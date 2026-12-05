@@ -24,6 +24,49 @@ YAHOO_CRYPTO_MAP = {
     "XRPUSDT": "XRP-USD",
     "DOGEUSDT": "DOGE-USD",
     "TONUSDT": "TON11419-USD",
+    "ADAUSDT": "ADA-USD",
+    "TRXUSDT": "TRX-USD",
+    "AVAXUSDT": "AVAX-USD",
+    "SHIBUSDT": "SHIB-USD",
+    "LINKUSDT": "LINK-USD",
+    "DOTUSDT": "DOT-USD",
+    "BCHUSDT": "BCH-USD",
+    "SUIUSDT": "SUI20947-USD",
+    "PEPEUSDT": "PEPE24478-USD",
+    "LTCUSDT": "LTC-USD",
+    "NEARUSDT": "NEAR-USD",
+    "APTUSDT": "APT21794-USD",
+    "UNIUSDT": "UNI7083-USD",
+    "ICPUSDT": "ICP-USD",
+    "ETCUSDT": "ETC-USD",
+    "RENDERUSDT": "RENDER-USD",
+    "TAOUSDT": "TAO22974-USD",
+    "FETUSDT": "FET-USD",
+    "AAVEUSDT": "AAVE-USD",
+    "XLMUSDT": "XLM-USD",
+    "HBARUSDT": "HBAR-USD",
+    "VETUSDT": "VET-USD",
+    "FILUSDT": "FIL-USD",
+    "ATOMUSDT": "ATOM-USD",
+    "ARBUSDT": "ARB11841-USD",
+    "OPUSDT": "OP-USD",
+    "INJUSDT": "INJ-USD",
+    "STXUSDT": "STX4847-USD",
+    "IMXUSDT": "IMX10603-USD",
+    "MKRUSDT": "MKR-USD",
+    "GRTUSDT": "GRT6719-USD",
+    "RUNEUSDT": "RUNE-USD",
+    "THETAUSDT": "THETA-USD",
+    "ALGOUSDT": "ALGO-USD",
+    "BONKUSDT": "BONK-USD",
+    "WIFUSDT": "WIF-USD",
+    "FLOKIUSDT": "FLOKI-USD",
+    "SEIUSDT": "SEI-USD",
+    "TIAUSDT": "TIA22861-USD",
+    "JUPUSDT": "JUP29210-USD",
+    "PYTHUSDT": "PYTH-USD",
+    "ENAUSDT": "ENA30171-USD",
+    "PENDLEUSDT": "PENDLE-USD",
 }
 
 CRYPTO_WATCHLIST: List[Dict[str, str]] = [
@@ -34,6 +77,49 @@ CRYPTO_WATCHLIST: List[Dict[str, str]] = [
     {"symbol": "XRPUSDT", "name_ar": "ريبل (XRP)", "name_en": "XRP"},
     {"symbol": "DOGEUSDT", "name_ar": "دوجكوين (DOGE)", "name_en": "Dogecoin"},
     {"symbol": "TONUSDT", "name_ar": "تونكوين (TON)", "name_en": "Toncoin"},
+    {"symbol": "ADAUSDT", "name_ar": "كاردانو (ADA)", "name_en": "Cardano"},
+    {"symbol": "TRXUSDT", "name_ar": "ترون (TRX)", "name_en": "TRON"},
+    {"symbol": "AVAXUSDT", "name_ar": "أفالانش (AVAX)", "name_en": "Avalanche"},
+    {"symbol": "SHIBUSDT", "name_ar": "شيبا إينو (SHIB)", "name_en": "Shiba Inu"},
+    {"symbol": "LINKUSDT", "name_ar": "تشين لينك (LINK)", "name_en": "Chainlink"},
+    {"symbol": "DOTUSDT", "name_ar": "بولكادوت (DOT)", "name_en": "Polkadot"},
+    {"symbol": "BCHUSDT", "name_ar": "بيتكوين كاش (BCH)", "name_en": "Bitcoin Cash"},
+    {"symbol": "SUIUSDT", "name_ar": "سوي (SUI)", "name_en": "Sui"},
+    {"symbol": "PEPEUSDT", "name_ar": "بيبي (PEPE)", "name_en": "Pepe"},
+    {"symbol": "LTCUSDT", "name_ar": "لايتكوين (LTC)", "name_en": "Litecoin"},
+    {"symbol": "NEARUSDT", "name_ar": "نير (NEAR)", "name_en": "NEAR Protocol"},
+    {"symbol": "APTUSDT", "name_ar": "أبتوس (APT)", "name_en": "Aptos"},
+    {"symbol": "UNIUSDT", "name_ar": "يونيسواب (UNI)", "name_en": "Uniswap"},
+    {"symbol": "ICPUSDT", "name_ar": "إنترنت كمبيوتر (ICP)", "name_en": "Internet Computer"},
+    {"symbol": "ETCUSDT", "name_ar": "إيثيريوم كلاسيك (ETC)", "name_en": "Ethereum Classic"},
+    {"symbol": "RENDERUSDT", "name_ar": "ريندر (RENDER)", "name_en": "Render"},
+    {"symbol": "TAOUSDT", "name_ar": "بيتنسور (TAO)", "name_en": "Bittensor"},
+    {"symbol": "FETUSDT", "name_ar": "فيتش AI (FET)", "name_en": "Fetch.ai"},
+    {"symbol": "AAVEUSDT", "name_ar": "آفي (AAVE)", "name_en": "Aave"},
+    {"symbol": "XLMUSDT", "name_ar": "ستيلار (XLM)", "name_en": "Stellar"},
+    {"symbol": "HBARUSDT", "name_ar": "هيديرا (HBAR)", "name_en": "Hedera"},
+    {"symbol": "VETUSDT", "name_ar": "في تشين (VET)", "name_en": "VeChain"},
+    {"symbol": "FILUSDT", "name_ar": "فايلكوين (FIL)", "name_en": "Filecoin"},
+    {"symbol": "ATOMUSDT", "name_ar": "كوزموس (ATOM)", "name_en": "Cosmos"},
+    {"symbol": "ARBUSDT", "name_ar": "أربيتروم (ARB)", "name_en": "Arbitrum"},
+    {"symbol": "OPUSDT", "name_ar": "أوبتيميزم (OP)", "name_en": "Optimism"},
+    {"symbol": "INJUSDT", "name_ar": "إنجيكتيف (INJ)", "name_en": "Injective"},
+    {"symbol": "STXUSDT", "name_ar": "ستاكس (STX)", "name_en": "Stacks"},
+    {"symbol": "IMXUSDT", "name_ar": "إميوتابل (IMX)", "name_en": "Immutable"},
+    {"symbol": "MKRUSDT", "name_ar": "ميكر (MKR)", "name_en": "Maker"},
+    {"symbol": "GRTUSDT", "name_ar": "ذا جراف (GRT)", "name_en": "The Graph"},
+    {"symbol": "RUNEUSDT", "name_ar": "ثورتشين (RUNE)", "name_en": "THORChain"},
+    {"symbol": "THETAUSDT", "name_ar": "ثيتا (THETA)", "name_en": "Theta Network"},
+    {"symbol": "ALGOUSDT", "name_ar": "ألجوراند (ALGO)", "name_en": "Algorand"},
+    {"symbol": "BONKUSDT", "name_ar": "بونك (BONK)", "name_en": "Bonk"},
+    {"symbol": "WIFUSDT", "name_ar": "دوج ويف هات (WIF)", "name_en": "dogwifhat"},
+    {"symbol": "FLOKIUSDT", "name_ar": "فلوكي (FLOKI)", "name_en": "FLOKI"},
+    {"symbol": "SEIUSDT", "name_ar": "سي (SEI)", "name_en": "Sei"},
+    {"symbol": "TIAUSDT", "name_ar": "سيليستيا (TIA)", "name_en": "Celestia"},
+    {"symbol": "JUPUSDT", "name_ar": "جوبيتر (JUP)", "name_en": "Jupiter"},
+    {"symbol": "PYTHUSDT", "name_ar": "بيث (PYTH)", "name_en": "Pyth Network"},
+    {"symbol": "ENAUSDT", "name_ar": "إيثينا (ENA)", "name_en": "Ethena"},
+    {"symbol": "PENDLEUSDT", "name_ar": "بندل (PENDLE)", "name_en": "Pendle"},
 ]
 
 ALLOWED_INTERVALS = {"1m", "5m", "15m", "1h", "4h", "1d"}
@@ -123,7 +209,10 @@ def _fetch_klines_df(symbol: str, interval: str, limit: int) -> pd.DataFrame:
         df = None
 
     if df is None or len(df) < 20:
-        df = _fetch_yahoo_crypto_klines(symbol, interval, limit)
+        for fb_int in (interval, "1h", "1d"):
+            df = _fetch_yahoo_crypto_klines(symbol, fb_int, limit)
+            if df is not None and len(df) >= 20:
+                break
 
     if df is None or len(df) < 20:
         raise HTTPException(status_code=503, detail=f"No kline data found for symbol '{symbol}'.")
@@ -238,7 +327,7 @@ def sniper_scan_crypto() -> Dict[str, Any]:
 
     alerts: List[Dict[str, Any]] = []
     scanned: List[Dict[str, Any]] = []
-    for meta in CRYPTO_WATCHLIST:
+    for meta in CRYPTO_WATCHLIST[:12]:
         try:
             res = _analyze_crypto_symbol(meta["symbol"], interval="1h", limit=120)
             sn = res["sniper"]

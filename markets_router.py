@@ -23,7 +23,51 @@ MARKET_CATALOG: Dict[str, Dict[str, Any]] = {
             {"ticker": "EAST.CA", "name_ar": "الشرقية للدخان", "name_en": "Eastern Co"},
             {"ticker": "FWRY.CA", "name_ar": "فوري", "name_en": "Fawry"},
             {"ticker": "SWDY.CA", "name_ar": "السويدي إليكتريك", "name_en": "Elsewedy Electric"},
-            {"ticker": "HRHO.CA", "name_ar": "هيرميس القابضة", "name_en": "EFG Holding"},
+            {"ticker": "HRHO.CA", "name_ar": "إي إف جي القابضة (هيرميس)", "name_en": "EFG Holding"},
+            {"ticker": "ETEL.CA", "name_ar": "المصرية للاتصالات", "name_en": "Telecom Egypt"},
+            {"ticker": "PHDC.CA", "name_ar": "بالم هيلز", "name_en": "Palm Hills"},
+            {"ticker": "ORAS.CA", "name_ar": "أوراسكوم كونستراكشون", "name_en": "Orascom Construction"},
+            {"ticker": "ABUK.CA", "name_ar": "أبو قير للأسمدة", "name_en": "Abu Qir Fertilizers"},
+            {"ticker": "MFPC.CA", "name_ar": "موبكو للأسمدة", "name_en": "MOPCO"},
+            {"ticker": "SKPC.CA", "name_ar": "سيدي كرير للبتروكيماويات", "name_en": "Sidi Kerir"},
+            {"ticker": "AMOC.CA", "name_ar": "أموك للزيوت", "name_en": "AMOC"},
+            {"ticker": "ESRS.CA", "name_ar": "حديد عز", "name_en": "Ezz Steel"},
+            {"ticker": "EFID.CA", "name_ar": "إيديتا للصناعات الغذائية", "name_en": "Edita Food"},
+            {"ticker": "JUFO.CA", "name_ar": "جهينة للصناعات الغذائية", "name_en": "Juhayna"},
+            {"ticker": "ORWE.CA", "name_ar": "النساجون الشرقيون", "name_en": "Oriental Weavers"},
+            {"ticker": "CIEB.CA", "name_ar": "كريدي أجريكول مصر", "name_en": "Credit Agricole Egypt"},
+            {"ticker": "ADIB.CA", "name_ar": "مصرف أبوظبي الإسلامي مصر", "name_en": "ADIB Egypt"},
+            {"ticker": "FAIT.CA", "name_ar": "بنك فيصل الإسلامي", "name_en": "Faisal Islamic Bank"},
+            {"ticker": "HDBK.CA", "name_ar": "بنك التعمير والإسكان", "name_en": "Housing & Dev Bank"},
+            {"ticker": "EXPA.CA", "name_ar": "بنك تنمية الصادرات", "name_en": "Export Dev Bank"},
+            {"ticker": "CANA.CA", "name_ar": "بنك قناة السويس", "name_en": "Suez Canal Bank"},
+            {"ticker": "BTFH.CA", "name_ar": "بلتون القابضة", "name_en": "Beltone Holding"},
+            {"ticker": "EFIH.CA", "name_ar": "إي فاينانس", "name_en": "e-finance"},
+            {"ticker": "EKHO.CA", "name_ar": "القابضة المصرية الكويتية ($)", "name_en": "Egypt Kuwait Holding"},
+            {"ticker": "EKHOA.CA", "name_ar": "القابضة المصرية الكويتية (جنيه)", "name_en": "EKH EGP"},
+            {"ticker": "HELI.CA", "name_ar": "مصر الجديدة للإسكان", "name_en": "Heliopolis Housing"},
+            {"ticker": "MASR.CA", "name_ar": "مدينة مصر للإسكان", "name_en": "Madinet Masr"},
+            {"ticker": "EMFD.CA", "name_ar": "إعمار مصر", "name_en": "Emaar Misr"},
+            {"ticker": "ORHD.CA", "name_ar": "أوراسكوم للتنمية", "name_en": "Orascom Development"},
+            {"ticker": "OCDI.CA", "name_ar": "سوديك", "name_en": "SODIC"},
+            {"ticker": "CLHO.CA", "name_ar": "مستشفيات كليوباترا", "name_en": "Cleopatra Hospitals"},
+            {"ticker": "ISPH.CA", "name_ar": "ابن سينا فارما", "name_en": "Ibnsina Pharma"},
+            {"ticker": "RMDA.CA", "name_ar": "راميدا للأدوية", "name_en": "Rameda Pharma"},
+            {"ticker": "GBCO.CA", "name_ar": "جي بي كورب (غبور)", "name_en": "GB Corp"},
+            {"ticker": "ALCN.CA", "name_ar": "الإسكندرية لتداول الحاويات", "name_en": "Alex Containers"},
+            {"ticker": "CSAG.CA", "name_ar": "القناة للتوكيلات الملاحية", "name_en": "Canal Shipping"},
+            {"ticker": "ARCC.CA", "name_ar": "العربية للأسمنت", "name_en": "Arabian Cement"},
+            {"ticker": "MCQE.CA", "name_ar": "مصر للأسمنت قنا", "name_en": "Misr Cement Qena"},
+            {"ticker": "SVCE.CA", "name_ar": "جنوب الوادي للأسمنت", "name_en": "South Valley Cement"},
+            {"ticker": "EGAL.CA", "name_ar": "مصر للألومنيوم", "name_en": "Egypt Aluminum"},
+            {"ticker": "KIMA.CA", "name_ar": "كيما للكيماويات", "name_en": "KIMA"},
+            {"ticker": "EGCH.CA", "name_ar": "كيما (الأسهم)", "name_en": "Egyptian Chemical"},
+            {"ticker": "DOMT.CA", "name_ar": "دومتي للصناعات الغذائية", "name_en": "Domty"},
+            {"ticker": "POUL.CA", "name_ar": "القاهرة للدواجن", "name_en": "Cairo Poultry"},
+            {"ticker": "ISMQ.CA", "name_ar": "حديد والصلب للمناجم", "name_en": "Iron & Steel Mines"},
+            {"ticker": "CCAP.CA", "name_ar": "القلعة القابضة", "name_en": "Qalaa Holdings"},
+            {"ticker": "RAYA.CA", "name_ar": "راية القابضة", "name_en": "Raya Holding"},
+            {"ticker": "DSCW.CA", "name_ar": "دايس للملابس الجاهزة", "name_en": "Dice Sport"},
         ],
     },
     "ksa": {
@@ -36,6 +80,11 @@ MARKET_CATALOG: Dict[str, Dict[str, Any]] = {
             {"ticker": "2010.SR", "name_ar": "سابك", "name_en": "SABIC"},
             {"ticker": "7010.SR", "name_ar": "إس تي سي (STC)", "name_en": "STC"},
             {"ticker": "1180.SR", "name_ar": "البنك الأهلي السعودي", "name_en": "SNB"},
+            {"ticker": "1211.SR", "name_ar": "معادن", "name_en": "Ma'aden"},
+            {"ticker": "2082.SR", "name_ar": "أكوا باور", "name_en": "ACWA Power"},
+            {"ticker": "1010.SR", "name_ar": "بنك الرياض", "name_en": "Riyad Bank"},
+            {"ticker": "1150.SR", "name_ar": "مصرف الإنماء", "name_en": "Alinma Bank"},
+            {"ticker": "2280.SR", "name_ar": "المراعي", "name_en": "Almarai"},
         ],
     },
     "uae": {
@@ -48,6 +97,11 @@ MARKET_CATALOG: Dict[str, Dict[str, Any]] = {
             {"ticker": "ADNOCDIST.AE", "name_ar": "أدنوك للتوزيع", "name_en": "ADNOC Distribution"},
             {"ticker": "ALDAR.AE", "name_ar": "الدار العقارية", "name_en": "Aldar Properties"},
             {"ticker": "DIB.AE", "name_ar": "دبي الإسلامي", "name_en": "Dubai Islamic Bank"},
+            {"ticker": "EAND.AE", "name_ar": "اتصالات (&e)", "name_en": "e& (Etisalat)"},
+            {"ticker": "IHC.AE", "name_ar": "العالمية القابضة (IHC)", "name_en": "IHC"},
+            {"ticker": "TAQA.AE", "name_ar": "أبوظبي الوطنية للطاقة", "name_en": "TAQA"},
+            {"ticker": "DEWA.AE", "name_ar": "ديوا (كهرباء ومياه دبي)", "name_en": "DEWA"},
+            {"ticker": "EMIRATESNBD.AE", "name_ar": "الإمارات دبي الوطني", "name_en": "Emirates NBD"},
         ],
     },
     "global": {
@@ -57,11 +111,54 @@ MARKET_CATALOG: Dict[str, Dict[str, Any]] = {
         "assets": [
             {"ticker": "NVDA", "name_ar": "إنفيديا (NVDA)", "name_en": "NVIDIA"},
             {"ticker": "AAPL", "name_ar": "أبل (AAPL)", "name_en": "Apple"},
-            {"ticker": "TSLA", "name_ar": "تسلا (TSLA)", "name_en": "Tesla"},
             {"ticker": "MSFT", "name_ar": "مايكروسوفت (MSFT)", "name_en": "Microsoft"},
             {"ticker": "AMZN", "name_ar": "أمازون (AMZN)", "name_en": "Amazon"},
-            {"ticker": "META", "name_ar": "ميتا (META)", "name_en": "Meta"},
             {"ticker": "GOOGL", "name_ar": "جوجل (GOOGL)", "name_en": "Alphabet"},
+            {"ticker": "META", "name_ar": "ميتا (META)", "name_en": "Meta"},
+            {"ticker": "TSLA", "name_ar": "تسلا (TSLA)", "name_en": "Tesla"},
+            {"ticker": "BRK-B", "name_ar": "بيركشاير هاثاواي (BRK-B)", "name_en": "Berkshire Hathaway"},
+            {"ticker": "AVGO", "name_ar": "برودكوم (AVGO)", "name_en": "Broadcom"},
+            {"ticker": "TSM", "name_ar": "تي إس إم سي (TSM)", "name_en": "TSMC"},
+            {"ticker": "JPM", "name_ar": "جي بي مورجان (JPM)", "name_en": "JPMorgan Chase"},
+            {"ticker": "V", "name_ar": "فيزا (V)", "name_en": "Visa"},
+            {"ticker": "WMT", "name_ar": "وولمارت (WMT)", "name_en": "Walmart"},
+            {"ticker": "LLY", "name_ar": "إيلي ليلي (LLY)", "name_en": "Eli Lilly"},
+            {"ticker": "UNH", "name_ar": "يونايتد هيلث (UNH)", "name_en": "UnitedHealth"},
+            {"ticker": "MA", "name_ar": "ماستركارد (MA)", "name_en": "Mastercard"},
+            {"ticker": "XOM", "name_ar": "إكسون موبيل (XOM)", "name_en": "Exxon Mobil"},
+            {"ticker": "ORCL", "name_ar": "أوراكل (ORCL)", "name_en": "Oracle"},
+            {"ticker": "COST", "name_ar": "كوستكو (COST)", "name_en": "Costco"},
+            {"ticker": "HD", "name_ar": "هوم ديبوت (HD)", "name_en": "Home Depot"},
+            {"ticker": "PG", "name_ar": "بروكتر آند جامبل (PG)", "name_en": "Procter & Gamble"},
+            {"ticker": "NFLX", "name_ar": "نتفليكس (NFLX)", "name_en": "Netflix"},
+            {"ticker": "JNJ", "name_ar": "جونسون آند جونسون (JNJ)", "name_en": "Johnson & Johnson"},
+            {"ticker": "BAC", "name_ar": "بنك أوف أمريكا (BAC)", "name_en": "Bank of America"},
+            {"ticker": "ABBV", "name_ar": "أبفي (ABBV)", "name_en": "AbbVie"},
+            {"ticker": "CRM", "name_ar": "سيلزفورس (CRM)", "name_en": "Salesforce"},
+            {"ticker": "KO", "name_ar": "كوكاكولا (KO)", "name_en": "Coca-Cola"},
+            {"ticker": "CVX", "name_ar": "شيفرون (CVX)", "name_en": "Chevron"},
+            {"ticker": "MRK", "name_ar": "ميرك (MRK)", "name_en": "Merck"},
+            {"ticker": "AMD", "name_ar": "إيه إم دي (AMD)", "name_en": "AMD"},
+            {"ticker": "PEP", "name_ar": "بيبسيكو (PEP)", "name_en": "PepsiCo"},
+            {"ticker": "TMO", "name_ar": "ثيرمو فيشر (TMO)", "name_en": "Thermo Fisher"},
+            {"ticker": "LIN", "name_ar": "ليندي (LIN)", "name_en": "Linde"},
+            {"ticker": "ACN", "name_ar": "أكسنتشر (ACN)", "name_en": "Accenture"},
+            {"ticker": "MCD", "name_ar": "ماكدونالدز (MCD)", "name_en": "McDonald's"},
+            {"ticker": "ADBE", "name_ar": "أدوبي (ADBE)", "name_en": "Adobe"},
+            {"ticker": "CSCO", "name_ar": "سيسكو (CSCO)", "name_en": "Cisco"},
+            {"ticker": "WFC", "name_ar": "ويلز فارجو (WFC)", "name_en": "Wells Fargo"},
+            {"ticker": "ABT", "name_ar": "أبوت (ABT)", "name_en": "Abbott"},
+            {"ticker": "IBM", "name_ar": "آي بي إم (IBM)", "name_en": "IBM"},
+            {"ticker": "GE", "name_ar": "جنرال إلكتريك (GE)", "name_en": "GE Aerospace"},
+            {"ticker": "CAT", "name_ar": "كاتربيلر (CAT)", "name_en": "Caterpillar"},
+            {"ticker": "INTU", "name_ar": "إنتويت (INTU)", "name_en": "Intuit"},
+            {"ticker": "QCOM", "name_ar": "كوالكوم (QCOM)", "name_en": "Qualcomm"},
+            {"ticker": "TXN", "name_ar": "تكساس إنسترومنتس (TXN)", "name_en": "Texas Instruments"},
+            {"ticker": "AMGN", "name_ar": "أمجن (AMGN)", "name_en": "Amgen"},
+            {"ticker": "UBER", "name_ar": "أوبر (UBER)", "name_en": "Uber"},
+            {"ticker": "PLTR", "name_ar": "بالانتير (PLTR)", "name_en": "Palantir"},
+            {"ticker": "NKE", "name_ar": "نايكي (NKE)", "name_en": "Nike"},
+            {"ticker": "DIS", "name_ar": "ديزني (DIS)", "name_en": "Disney"},
         ],
     },
     "energy": {
@@ -160,7 +257,11 @@ def _fetch_ohlcv_df(ticker: str, interval: str) -> pd.DataFrame:
         except Exception:
             pass
 
-    if df.empty or len(df) < 20:
+    if (df.empty or len(df) < 20) and interval != "1d":
+        # Graceful fallback to daily candles for regional/illiquid markets when intraday bars are unavailable (eliminates HTTP 404)
+        return _fetch_ohlcv_df(ticker, "1d")
+
+    if df.empty or len(df) < 5:
         raise HTTPException(status_code=404, detail=f"No market data available for '{ticker}' ({interval}).")
 
     _market_cache[cache_key] = (now, df)
@@ -250,7 +351,7 @@ def sniper_scan_markets(group: str = Query("all")) -> Dict[str, Any]:
     if g == "all":
         targets = ["COMI.CA", "TMGH.CA", "2222.SR", "1120.SR", "EMAAR.AE", "FAB.AE", "NVDA", "AAPL", "TSLA", "CL=F", "BZ=F"]
     elif g in MARKET_CATALOG:
-        targets = [a["ticker"] for a in MARKET_CATALOG[g]["assets"]]
+        targets = [a["ticker"] for a in MARKET_CATALOG[g]["assets"][:12]]
     else:
         raise HTTPException(status_code=400, detail=f"Unknown group '{group}'.")
 
