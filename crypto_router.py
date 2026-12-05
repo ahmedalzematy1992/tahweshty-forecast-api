@@ -13,7 +13,18 @@ router = APIRouter(prefix="/api/v1/crypto", tags=["Crypto Trading Engine"])
 BINANCE_BASES = [
     "https://data-api.binance.vision",
     "https://api.binance.com",
+    "https://api.binance.us",
 ]
+
+YAHOO_CRYPTO_MAP = {
+    "BTCUSDT": "BTC-USD",
+    "ETHUSDT": "ETH-USD",
+    "SOLUSDT": "SOL-USD",
+    "BNBUSDT": "BNB-USD",
+    "XRPUSDT": "XRP-USD",
+    "DOGEUSDT": "DOGE-USD",
+    "TONUSDT": "TON11419-USD",
+}
 
 CRYPTO_WATCHLIST: List[Dict[str, str]] = [
     {"symbol": "BTCUSDT", "name_ar": "بيتكوين (BTC)", "name_en": "Bitcoin"},
@@ -48,6 +59,45 @@ def _binance_get(path: str, params: Dict[str, Any]) -> Any:
     raise HTTPException(status_code=503, detail=f"Binance public feed unavailable: {last_err}")
 
 
+def _fetch_yahoo_crypto_klines(symbol: str, interval: str, limit: int) -> pd.DataFrame | None:
+    yf_sym = YAHOO_CRYPTO_MAP.get(symbol, symbol.replace("USDT", "-USD") if symbol.endswith("USDT") else f"{symbol}-USD")
+    yf_int = {"1m": "1m", "5m": "5m", "15m": "15m", "1h": "1h", "4h": "1h", "1d": "1d"}.get(interval, "1h")
+    yf_range = {"1m": "1d", "5m": "5d", "15m": "5d", "1h": "60d", "4h": "60d", "1d": "2y"}.get(interval, "60d")
+    try:
+        url = f"https://query1.finance.yahoo.com/v8/finance/chart/{yf_sym}?range={yf_range}&interval={yf_int}"
+        resp = requests.get(
+            url,
+            timeout=14,
+            headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"},
+        )
+        if resp.status_code != 200:
+            return None
+        res_list = resp.json().get("chart", {}).get("result") or []
+        if not res_list:
+            return None
+        r0 = res_list[0]
+        ts_list = r0.get("timestamp") or []
+        q = (r0.get("indicators", {}).get("quote") or [{}])[0]
+        opens, highs, lows, closes, vols = q.get("open") or [], q.get("high") or [], q.get("low") or [], q.get("close") or [], q.get("volume") or []
+        rows = []
+        for i in range(min(len(ts_list), len(closes))):
+            if closes[i] is None or opens[i] is None or highs[i] is None or lows[i] is None:
+                continue
+            rows.append({
+                "ts": int(ts_list[i]),
+                "open": float(opens[i]),
+                "high": float(highs[i]),
+                "low": float(lows[i]),
+                "close": float(closes[i]),
+                "volume": float(vols[i] or 0.0) if i < len(vols) else 0.0,
+            })
+        if len(rows) < 20:
+            return None
+        return pd.DataFrame(rows).tail(limit).reset_index(drop=True)
+    except Exception:
+        return None
+
+
 def _fetch_klines_df(symbol: str, interval: str, limit: int) -> pd.DataFrame:
     cache_key = f"klines:{symbol}:{interval}:{limit}"
     ttl = 25 if interval in {"1m", "5m", "15m"} else (60 if interval in {"1h", "4h"} else 300)
@@ -56,21 +106,28 @@ def _fetch_klines_df(symbol: str, interval: str, limit: int) -> pd.DataFrame:
     if cached and (now - cached[0] < ttl):
         return cached[1]
 
-    raw = _binance_get("/api/v3/klines", {"symbol": symbol, "interval": interval, "limit": limit})
-    if not isinstance(raw, list) or len(raw) < 20:
-        raise HTTPException(status_code=404, detail=f"No kline data found for symbol '{symbol}'.")
+    df: pd.DataFrame | None = None
+    try:
+        raw = _binance_get("/api/v3/klines", {"symbol": symbol, "interval": interval, "limit": limit})
+        if isinstance(raw, list) and len(raw) >= 20:
+            rows = [{
+                "ts": int(k[0] // 1000),
+                "open": float(k[1]),
+                "high": float(k[2]),
+                "low": float(k[3]),
+                "close": float(k[4]),
+                "volume": float(k[5]),
+            } for k in raw]
+            df = pd.DataFrame(rows)
+    except Exception:
+        df = None
 
-    rows = []
-    for k in raw:
-        rows.append({
-            "ts": int(k[0] // 1000),
-            "open": float(k[1]),
-            "high": float(k[2]),
-            "low": float(k[3]),
-            "close": float(k[4]),
-            "volume": float(k[5]),
-        })
-    df = pd.DataFrame(rows)
+    if df is None or len(df) < 20:
+        df = _fetch_yahoo_crypto_klines(symbol, interval, limit)
+
+    if df is None or len(df) < 20:
+        raise HTTPException(status_code=503, detail=f"No kline data found for symbol '{symbol}'.")
+
     _crypto_cache[cache_key] = (now, df)
     return df
 
