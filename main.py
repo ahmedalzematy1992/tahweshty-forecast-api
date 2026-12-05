@@ -18,6 +18,7 @@ from sklearn.preprocessing import StandardScaler
 
 from crypto_router import router as crypto_router
 from markets_router import router as markets_router
+from spot_router import router as spot_router
 
 # ---------------------------------------------------------------------------
 # Configuration: Assets & Direct Multi-Horizon Specs
@@ -103,6 +104,7 @@ app.add_middleware(
 
 app.include_router(crypto_router)
 app.include_router(markets_router)
+app.include_router(spot_router)
 
 # ---------------------------------------------------------------------------
 # Helpers: Technicals, FRED Labor Data, Egypt RSS Sentiment
