@@ -513,11 +513,12 @@ def compute_asset_forecast(
         })
 
     rsi_status_ar = "تشبع شرائي" if current_rsi >= 70 else ("تشبع بيعي" if current_rsi <= 30 else "متوازن")
-    hist_tail = price_series.tail(60)
+    hist_tail = close.tail(60)
     dec_hist = 2 if current_price >= 10 else 4
     history_points = [
-        {"ts": int(ts.timestamp()), "c": round(float(val), dec_hist)}
+        {"ts": int(pd.Timestamp(ts).timestamp()), "c": round(float(val), dec_hist)}
         for ts, val in hist_tail.items()
+        if pd.notna(val)
     ]
     return {
         "asset": asset_key,

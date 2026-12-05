@@ -88,20 +88,20 @@ MARKET_CATALOG: Dict[str, Dict[str, Any]] = {
         ],
     },
     "uae": {
-        "label_ar": "الإمارات (ADX/DFM)",
-        "label_en": "UAE (ADX/DFM)",
+        "label_ar": "الإمارات (DFM)",
+        "label_en": "UAE (DFM)",
         "unit": "AED",
         "assets": [
             {"ticker": "EMAAR.AE", "name_ar": "إعمار العقارية", "name_en": "Emaar Properties"},
-            {"ticker": "FAB.AE", "name_ar": "أبوظبي الأول", "name_en": "First Abu Dhabi Bank"},
-            {"ticker": "ADNOCDIST.AE", "name_ar": "أدنوك للتوزيع", "name_en": "ADNOC Distribution"},
-            {"ticker": "ALDAR.AE", "name_ar": "الدار العقارية", "name_en": "Aldar Properties"},
             {"ticker": "DIB.AE", "name_ar": "دبي الإسلامي", "name_en": "Dubai Islamic Bank"},
-            {"ticker": "EAND.AE", "name_ar": "اتصالات (&e)", "name_en": "e& (Etisalat)"},
-            {"ticker": "IHC.AE", "name_ar": "العالمية القابضة (IHC)", "name_en": "IHC"},
-            {"ticker": "TAQA.AE", "name_ar": "أبوظبي الوطنية للطاقة", "name_en": "TAQA"},
-            {"ticker": "DEWA.AE", "name_ar": "ديوا (كهرباء ومياه دبي)", "name_en": "DEWA"},
             {"ticker": "EMIRATESNBD.AE", "name_ar": "الإمارات دبي الوطني", "name_en": "Emirates NBD"},
+            {"ticker": "DEWA.AE", "name_ar": "ديوا (كهرباء ومياه دبي)", "name_en": "DEWA"},
+            {"ticker": "DU.AE", "name_ar": "دو للاتصالات (du)", "name_en": "Emirates Integrated Telecom"},
+            {"ticker": "SALIK.AE", "name_ar": "سالك", "name_en": "Salik"},
+            {"ticker": "EMAARDEV.AE", "name_ar": "إعمار للتطوير", "name_en": "Emaar Development"},
+            {"ticker": "AIRARABIA.AE", "name_ar": "العربية للطيران", "name_en": "Air Arabia"},
+            {"ticker": "DFM.AE", "name_ar": "سوق دبي المالي", "name_en": "Dubai Financial Market"},
+            {"ticker": "DIC.AE", "name_ar": "دبي للاستثمار", "name_en": "Dubai Investments"},
         ],
     },
     "global": {
@@ -349,7 +349,7 @@ def sniper_scan_markets(group: str = Query("all")) -> Dict[str, Any]:
 
     # Pick flagship symbols when scanning "all" to stay fast & within free-tier timeouts
     if g == "all":
-        targets = ["COMI.CA", "TMGH.CA", "2222.SR", "1120.SR", "EMAAR.AE", "FAB.AE", "NVDA", "AAPL", "TSLA", "CL=F", "BZ=F"]
+        targets = ["COMI.CA", "TMGH.CA", "2222.SR", "1120.SR", "EMAAR.AE", "DIB.AE", "NVDA", "AAPL", "TSLA", "CL=F", "BZ=F"]
     elif g in MARKET_CATALOG:
         targets = [a["ticker"] for a in MARKET_CATALOG[g]["assets"][:12]]
     else:
