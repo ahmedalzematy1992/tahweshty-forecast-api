@@ -16,6 +16,9 @@ from sklearn.linear_model import Ridge
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 
+from crypto_router import router as crypto_router
+from markets_router import router as markets_router
+
 # ---------------------------------------------------------------------------
 # Configuration: Assets & Direct Multi-Horizon Specs
 # ---------------------------------------------------------------------------
@@ -97,6 +100,9 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+app.include_router(crypto_router)
+app.include_router(markets_router)
 
 # ---------------------------------------------------------------------------
 # Helpers: Technicals, FRED Labor Data, Egypt RSS Sentiment
