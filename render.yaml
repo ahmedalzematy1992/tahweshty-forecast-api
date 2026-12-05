@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: tahweshty-forecast-api
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: 8000
+      - key: PYTHONUNBUFFERED
+        value: "1"
